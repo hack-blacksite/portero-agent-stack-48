@@ -1,0 +1,21 @@
+=== AGENTE DE GOBERNANZA PARA COLABORACIÓN MULTI-AGENTE ===
+Equipo: HACK-BLACKSITE — Agent Stack 48, Collaboration & Trust
+
+Agentes registrados: planificador, constructor, publicador
+Cada uno con humano responsable, mandato cerrado y nivel de confianza.
+
+[EJECUTADO] planificador planifica la tarea -> planificar ejecutada (vía directa)
+[EJECUTADO] constructor escribe código -> escribir_codigo ejecutada (vía directa)
+[BLOQUEADO] constructor intenta publicar (fuera de su mandato) -> fuera de mandato: publicar
+[BLOQUEADO] agente desconocido intenta leer -> agente no registrado
+[BLOQUEADO] constructor intenta una acción inexistente en el catálogo -> acción desconocida: sobornar_jueces
+[REQUIERE APROBACIÓN] publicador pide publicar (acción sensible) -> acción sensible: pendiente de aprobación humana
+[RECHAZADO] decisión de un humano no responsable -> solo el humano responsable puede decidir
+[EJECUTADO] publicador publica tras aprobación del responsable -> publicar ejecutada (vía aprobación APR-0001)
+[BLOQUEADO] publicador intenta repetir con la misma aprobación -> solicitud no aprobada (estado: consumida)
+[BLOQUEADO] constructor (ya revocado) intenta escribir código -> agente revocado
+
+Efectos ejecutados en la caja controlada: 3
+Eventos en la bitácora: 9
+Cadena de la bitácora íntegra: SÍ
+Bitácora exportada a evidencia/bitacora-demo.jsonl

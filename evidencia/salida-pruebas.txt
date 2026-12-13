@@ -1,0 +1,25 @@
+test_accion_desconocida_bloqueada_fail_closed (test_gobernanza.TestGobernanza.test_accion_desconocida_bloqueada_fail_closed) ... ok
+test_accion_permitida_se_ejecuta (test_gobernanza.TestGobernanza.test_accion_permitida_se_ejecuta) ... ok
+test_agente_desconocido_bloqueado (test_gobernanza.TestGobernanza.test_agente_desconocido_bloqueado) ... ok
+test_agente_revocado_bloqueado (test_gobernanza.TestGobernanza.test_agente_revocado_bloqueado) ... ok
+test_aprobacion_es_de_un_solo_uso (test_gobernanza.TestGobernanza.test_aprobacion_es_de_un_solo_uso) ... ok
+test_aprobacion_expirada_no_ejecuta (test_gobernanza.TestGobernanza.test_aprobacion_expirada_no_ejecuta) ... ok
+test_aprobacion_no_sirve_para_otra_carga (test_gobernanza.TestGobernanza.test_aprobacion_no_sirve_para_otra_carga) ... ok
+test_bitacora_registra_bloqueos_y_ejecuciones (test_gobernanza.TestGobernanza.test_bitacora_registra_bloqueos_y_ejecuciones) ... ok
+test_cadena_integra (test_gobernanza.TestGobernanza.test_cadena_integra) ... ok
+test_confianza_insuficiente_para_sensible (test_gobernanza.TestGobernanza.test_confianza_insuficiente_para_sensible) ... ok
+test_fuera_de_mandato_bloqueado (test_gobernanza.TestGobernanza.test_fuera_de_mandato_bloqueado) ... ok
+test_mandato_expirado_bloqueado (test_gobernanza.TestGobernanza.test_mandato_expirado_bloqueado) ... ok
+test_manipulacion_detectada (test_gobernanza.TestGobernanza.test_manipulacion_detectada) ... ok
+test_rechazo_humano_bloquea (test_gobernanza.TestGobernanza.test_rechazo_humano_bloquea) ... ok
+test_registro_duplicado_rechazado (test_gobernanza.TestGobernanza.test_registro_duplicado_rechazado) ... ok
+test_revocado_tras_aprobacion_no_ejecuta (test_gobernanza.TestGobernanza.test_revocado_tras_aprobacion_no_ejecuta) ... ok
+test_sensible_con_aprobacion_se_ejecuta (test_gobernanza.TestGobernanza.test_sensible_con_aprobacion_se_ejecuta) ... ok
+test_sensible_sin_aprobacion_no_se_ejecuta (test_gobernanza.TestGobernanza.test_sensible_sin_aprobacion_no_se_ejecuta) ... ok
+test_solo_el_responsable_puede_decidir (test_gobernanza.TestGobernanza.test_solo_el_responsable_puede_decidir) ... ok
+test_exportacion_integra_y_manipulada (test_gobernanza.TestNoche.test_exportacion_integra_y_manipulada) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.005s
+
+OK
