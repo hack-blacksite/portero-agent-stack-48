@@ -103,7 +103,7 @@ Collaboration & Trust).
 
 ## Submission status (12 Dec 2026)
 
-Code, tests and design notes are in this folder. Still pending before submitting: create the team on the event platform, record the demo video, capture fresh test/demo evidence into `evidencia/`, publish this project in a public repository for the judges, and complete the submission form. See `docs/ENTREGA.md` for the checklist. No keys or credentials are stored in this project.
+Entrega lista: demo ejecutada, 20 pruebas OK, evidencia y vídeo en evidencia/, repo público para jueces. Único paso externo: formulario de Agent Stack 48 en lablab.build (equipo hack-blacksite). Detalle en docs/ENTREGA.md. for the checklist. No keys or credentials are stored in this project.
 
 ## Equipo
 
